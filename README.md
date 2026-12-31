@@ -19,6 +19,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v3.0.0 | [`v3.0.0`](https://github.com/chainguard-actions/jdx-jactionlint/tree/v3.0.0) | [`89e2bcc`](https://github.com/jdx/jactionlint/commit/89e2bcc95c89e7d4509061a19636c436f808a726) | [`HARDENING.md`](https://github.com/chainguard-actions/jdx-jactionlint/blob/v3.0.0/HARDENING.md) |
 | v3.1.0 | [`v3.1.0`](https://github.com/chainguard-actions/jdx-jactionlint/tree/v3.1.0) | [`e96132c`](https://github.com/jdx/jactionlint/commit/e96132ce6c8d7f0053b56b652f86d8b5ae3e8ef5) | [`HARDENING.md`](https://github.com/chainguard-actions/jdx-jactionlint/blob/v3.1.0/HARDENING.md) |
 | v3.2.0 | [`v3.2.0`](https://github.com/chainguard-actions/jdx-jactionlint/tree/v3.2.0) | [`5af0583`](https://github.com/jdx/jactionlint/commit/5af0583c9b2d2fa84da88c0fa459e941abdee12b) | [`HARDENING.md`](https://github.com/chainguard-actions/jdx-jactionlint/blob/v3.2.0/HARDENING.md) |
+| v3.3.0 | [`v3.3.0`](https://github.com/chainguard-actions/jdx-jactionlint/tree/v3.3.0) | [`7a7f642`](https://github.com/jdx/jactionlint/commit/7a7f6425ae6be844ae1f26b08d837b41a190ba15) | [`HARDENING.md`](https://github.com/chainguard-actions/jdx-jactionlint/blob/v3.3.0/HARDENING.md) |
 
 ## Privacy
 
